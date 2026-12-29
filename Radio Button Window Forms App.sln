@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.38010.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Radio Button Window Forms App", "Radio Button Window Forms App\Radio Button Window Forms App.csproj", "{D6DA7EBC-551E-4309-9F50-BBB1924F63A2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6DA7EBC-551E-4309-9F50-BBB1924F63A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6DA7EBC-551E-4309-9F50-BBB1924F63A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6DA7EBC-551E-4309-9F50-BBB1924F63A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6DA7EBC-551E-4309-9F50-BBB1924F63A2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {19286665-0158-46D9-84B3-81E8C811A410}
+	EndGlobalSection
+EndGlobal
